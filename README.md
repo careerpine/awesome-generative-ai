@@ -446,6 +446,7 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 - [Whimsical AI](https://whimsical.com/ai) - GPT-powered mind mapping, flowcharts, and visual tools for rapid idea development and process organization.
 - [Selfies with Sama](https://selfies-with-sama.vost.ai) - Grab a picture with a real-life billionaire!
 - [Pangram](https://www.pangram.com/) - Detects AI-generated and AI-assisted text through a web interface, browser extension, and API.
+- [CareerPine](https://careerpine.com/) - Adaptive 5-minute AI career assessment backed by U.S. Bureau of Labor Statistics (BLS) and O*NET data across 3,119 official occupations.
 
 ## Learning resources
 
